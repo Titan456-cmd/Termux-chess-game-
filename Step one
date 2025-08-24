@@ -1,0 +1,9 @@
+Install what you need
+
+bash
+
+pkg update && pkg upgrade
+pkg install python nano
+python -m pip install --upgrade pip
+pip install python-chess
+# if "pip" doesn't work, try: pip3 install python-chess
